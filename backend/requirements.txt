@@ -1,0 +1,6 @@
+flask
+flask-cors
+yt-dlp
+opencv-python
+img2pdf
+python-pptx
